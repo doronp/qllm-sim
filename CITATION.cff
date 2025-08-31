@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: Minimal Hybrid Head Simulation (Quantum-inspired)
+authors:
+  - family-names: Podoleanu
+    given-names: Doron
+license: MIT
+doi: 10.5281/zenodo.16949204
+date-released: 2025-08-31
+keywords:
+  - machine learning
+  - large language models
+  - quantum computing
+  - code generation
+  - quantum-inspired
+  - transformers
+repository-code: https://github.com/doronp/qllm-sim
